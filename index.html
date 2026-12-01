@@ -27,13 +27,16 @@ body{overflow-wrap:break-word}
 strong{overflow-wrap:anywhere}
 body{margin:0;background:radial-gradient(900px 420px at 50% -120px,#dff0e7,transparent 70%),var(--bg);color:var(--fg);font:16px/1.55 var(--font);min-height:100vh;
   padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
-.wrap{max-width:880px;margin:0 auto;padding:48px 20px 56px}
-header{text-align:center;margin-bottom:40px}
+.wrap{max-width:880px;margin:0 auto;padding:32px 20px 40px}
+header{text-align:center;margin-bottom:28px}
 .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--em);background:var(--em-soft);padding:6px 12px;border-radius:999px}
-h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,6vw,46px);line-height:1.12;margin:16px 0 12px;letter-spacing:-.01em}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,6vw,42px);line-height:1.12;margin:14px 0 10px;letter-spacing:-.01em}
+.hero-cta{margin-top:22px}
+.hero-cta .btn{min-height:54px;padding:14px 28px;font-size:17px;box-shadow:0 10px 22px -10px #0b6b4f99}
+.hero-hint{margin:10px 0 0;color:var(--mut);font-size:14px}
 .lead{max-width:560px;margin:0 auto;color:var(--mut);font-size:clamp(16px,2.4vw,18px)}
-h2{font-family:var(--serif);font-weight:600;font-size:clamp(22px,4vw,28px);margin:0 0 18px;letter-spacing:-.005em}
-section{margin-top:48px}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(22px,4vw,28px);margin:0 0 14px;letter-spacing:-.005em}
+section{margin-top:32px}
 a{color:var(--em)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:14px;border:1.5px solid var(--em);background:var(--em);color:#fff;font:600 16px/1.2 var(--font);text-decoration:none;cursor:pointer;transition:background .15s,transform .15s}
 .btn:hover{background:var(--em-d);border-color:var(--em-d)}
@@ -41,35 +44,34 @@ a{color:var(--em)}
 .btn.ghost{background:transparent;color:var(--em)}
 .btn.ghost:hover{background:var(--em-soft)}
 :focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:12px}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(3,1fr);counter-reset:s}
-.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 1px 2px #0b3d2d0a,0 8px 24px -12px #0b3d2d22;display:flex;flex-direction:column;gap:8px}
-.step .n{width:34px;height:34px;border-radius:50%;background:var(--em-soft);color:var(--em);font-weight:700;display:grid;place-items:center}
-.step h3{margin:6px 0 0;font-size:18px}
-.step p{margin:0;color:var(--mut);font-size:15px}
-.step .btn{margin-top:auto;align-self:flex-start}
-.step p+.btn{margin-top:10px}
-.cards{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 1px 2px #0b3d2d0a,0 8px 24px -12px #0b3d2d22}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(3,1fr);counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 1px 2px #0b3d2d0a,0 8px 24px -12px #0b3d2d22;display:flex;gap:12px;align-items:flex-start}
+.step .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--em-soft);color:var(--em);font-weight:700;display:grid;place-items:center}
+.step h3{margin:3px 0 4px;font-size:16.5px}
+.step p{margin:0;color:var(--mut);font-size:14.5px;line-height:1.5}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(3,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:12px;box-shadow:0 1px 2px #0b3d2d0a,0 8px 24px -12px #0b3d2d22}
 .card img{width:72px;height:72px;border-radius:18px;box-shadow:0 0 0 1px #0000000f,0 6px 14px -6px #0b3d2d55}
 .card h3{margin:0;font-size:20px}
 .card p{margin:0;color:var(--mut);font-size:15px;flex:1}
 .card .btn{width:100%}
 .pill{display:inline-block;font-size:12px;font-weight:600;color:var(--mut);background:#eef3f0;padding:3px 9px;border-radius:999px;vertical-align:middle;margin-left:6px}
-.share{background:var(--em);color:#fff;border-radius:var(--r);padding:28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.share{background:var(--em);color:#fff;border-radius:var(--r);padding:22px 24px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .share h2{color:#fff;margin:0 0 6px;font-size:22px}
 .share p{margin:0;color:#d4ece1;max-width:460px}
 .share .btn{background:#fff;color:var(--em);border-color:#fff}
 .share .btn:hover{background:var(--em-soft)}
 .share :focus-visible{outline-color:#fff}
-.note{margin-top:20px;color:var(--mut);font-size:14px;text-align:center}
+.note{margin-top:14px;color:var(--mut);font-size:14px;text-align:center}
 .faq{display:grid;gap:10px}
 details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 18px}
 summary{cursor:pointer;font-weight:600;padding:16px 0;min-height:48px;list-style-position:inside}
 details p{margin:0 0 16px;color:var(--mut);font-size:15px}
-footer{margin-top:48px;text-align:center;color:var(--mut);font-size:13px}
+footer{margin-top:32px;text-align:center;color:var(--mut);font-size:13px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:760px){
-  .wrap{padding:32px 16px 40px}
+  .wrap{padding:24px 16px 32px}
+  .hero-cta .btn{width:100%}
   .steps,.cards{grid-template-columns:minmax(0,1fr)}
   .card{flex-direction:row;flex-wrap:wrap;align-items:center}
   .card .t{flex:1;min-width:150px}
@@ -86,19 +88,19 @@ footer{margin-top:48px;text-align:center;color:var(--mut);font-size:13px}
   <span class="eyebrow">Закрытое тестирование · Android</span>
   <h1>Помогите сделать приложения лучше</h1>
   <p class="lead">Три приложения для Android: Dir Quran, Azkaral и MySaudiya. Установка идёт через Google Play, обновления приходят автоматически.</p>
+  <div class="hero-cta"><a class="btn" href="https://groups.google.com/g/quran-test" target="_blank" rel="noopener">Вступить в тестирование</a>
+  <p class="hero-hint">Шаг 1 — вступить в Google-группу. Это бесплатно.</p></div>
 </header>
 
 <section aria-labelledby="how">
-  <h2 id="how">Как присоединиться</h2>
+  <h2 id="how">Как это работает</h2>
   <ol class="steps">
-    <li class="step"><span class="n" aria-hidden="true">1</span><h3>Вступите в группу</h3>
-      <p>Нажмите кнопку и вступите в Google-группу <strong>quran-test@googlegroups.com</strong> с тем аккаунтом, который используете в Google Play.</p>
-      <a class="btn" href="https://groups.google.com/g/quran-test" target="_blank" rel="noopener">Вступить в группу</a></li>
-    <li class="step"><span class="n" aria-hidden="true">2</span><h3>Установите через Google Play</h3>
-      <p>После вступления откройте любое приложение ниже и нажмите «Установить» на странице Google Play.</p>
-      <a class="btn ghost" href="#apps">К приложениям</a></li>
-    <li class="step"><span class="n" aria-hidden="true">3</span><h3>Участвуйте в тестировании</h3>
-      <p>Пользуйтесь приложениями как обычно. Если что-то работает не так, сообщите об этом — это и есть тестирование.</p></li>
+    <li class="step"><span class="n" aria-hidden="true">1</span><div><h3>Вступите в Google-группу</h3>
+      <p>Нажмите «Вступить в тестирование» и вступите в группу <strong>quran-test@googlegroups.com</strong> тем аккаунтом, который используете в Google Play.</p></div></li>
+    <li class="step"><span class="n" aria-hidden="true">2</span><div><h3>Установите через Google Play</h3>
+      <p>Откройте нужное приложение ниже и нажмите «Установить». Доступ появляется после вступления в группу.</p></div></li>
+    <li class="step"><span class="n" aria-hidden="true">3</span><div><h3>Оставайтесь в тестировании</h3>
+      <p>Не выходите из группы и не удаляйте приложения: обновления будут приходить сами. Нашли ошибку — сообщите нам.</p></div></li>
   </ol>
 </section>
 
@@ -138,7 +140,7 @@ footer{margin-top:48px;text-align:center;color:var(--mut);font-size:13px}
   <div class="faq">
     <details><summary>Какой аккаунт использовать?</summary><p>Тот же Google-аккаунт, которым вы пользуетесь в Google Play на своём телефоне.</p></details>
     <details><summary>Нужен ли iPhone или компьютер?</summary><p>Нет. Тестирование проходит на Android-устройствах через Google Play.</p></details>
-    <details><summary>Как выйти из тестирования?</summary><p>Выйдите из Google-группы или удалите приложение.</p></details>
+    <details><summary>Как выйти из тестирования?</summary><p>Выйдите из Google-группы или удалите приложение. Пока вы в группе и приложение установлено, вы остаётесь участником тестирования.</p></details>
   </div>
 </section>
 <footer>MySaudiya</footer>
