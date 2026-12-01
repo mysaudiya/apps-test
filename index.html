@@ -2,41 +2,162 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Android-тестирование</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Android-тестирование — Dir Quran, Azkaral, MySaudiya</title>
+<meta name="description" content="Присоединяйтесь к закрытому тестированию трёх Android-приложений: Dir Quran, Azkaral и MySaudiya. Вступите в группу и установите приложения через Google Play.">
+<meta name="theme-color" content="#f5f8f6">
+<meta property="og:title" content="Android-тестирование: Dir Quran, Azkaral, MySaudiya">
+<meta property="og:description" content="Вступите в Google-группу и установите три приложения через Google Play.">
+<meta property="og:image" content="https://mysaudiya.github.io/apps-test/icons/mysaudiya.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-:root{--bg:#f6f5f1;--fg:#1c1c1a;--card:#fff;--mut:#6b6b66;--ac:#0b6b4f;--bd:#e4e2da}
-@media(prefers-color-scheme:dark){:root{--bg:#121413;--fg:#eeeee9;--card:#1c1f1d;--mut:#9a9d98;--ac:#3fb98f;--bd:#2a2e2b}}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 -apple-system,system-ui,sans-serif}
-main{max-width:640px;margin:0 auto;padding:32px 16px}
-h1{font-size:26px;margin:0 0 6px}
-p.s{color:var(--mut);margin:0 0 24px}
-.c{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:16px;margin-bottom:14px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
-.c img{width:64px;height:64px;border-radius:14px}
-.i{flex:1;min-width:140px}
-.i b{font-size:18px;display:block}
-p>.btn{display:inline-block;margin-bottom:18px}
-.i span{color:var(--mut);font-size:14px}
-a.btn{padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;background:var(--ac);color:#fff}
-ol{color:var(--mut);font-size:14px;padding-left:20px}
+:root{
+  --bg:#f5f8f6;--surface:#fff;--fg:#14211b;--mut:#4d5e56;--line:#dfe8e3;
+  --em:#0b6b4f;--em-d:#08543e;--em-soft:#e4f3ec;--ring:#0b6b4f55;
+  --r:22px;
+  --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:ui-serif,"New York",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+.step,.card{min-width:0}
+strong{overflow-wrap:anywhere}
+body{margin:0;background:radial-gradient(900px 420px at 50% -120px,#dff0e7,transparent 70%),var(--bg);color:var(--fg);font:16px/1.55 var(--font);min-height:100vh;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.wrap{max-width:880px;margin:0 auto;padding:48px 20px 56px}
+header{text-align:center;margin-bottom:40px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--em);background:var(--em-soft);padding:6px 12px;border-radius:999px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,6vw,46px);line-height:1.12;margin:16px 0 12px;letter-spacing:-.01em}
+.lead{max-width:560px;margin:0 auto;color:var(--mut);font-size:clamp(16px,2.4vw,18px)}
+h2{font-family:var(--serif);font-weight:600;font-size:clamp(22px,4vw,28px);margin:0 0 18px;letter-spacing:-.005em}
+section{margin-top:48px}
+a{color:var(--em)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:14px;border:1.5px solid var(--em);background:var(--em);color:#fff;font:600 16px/1.2 var(--font);text-decoration:none;cursor:pointer;transition:background .15s,transform .15s}
+.btn:hover{background:var(--em-d);border-color:var(--em-d)}
+.btn:active{transform:scale(.98)}
+.btn.ghost{background:transparent;color:var(--em)}
+.btn.ghost:hover{background:var(--em-soft)}
+:focus-visible{outline:3px solid var(--ring);outline-offset:2px;border-radius:12px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(3,1fr);counter-reset:s}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 1px 2px #0b3d2d0a,0 8px 24px -12px #0b3d2d22;display:flex;flex-direction:column;gap:8px}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--em-soft);color:var(--em);font-weight:700;display:grid;place-items:center}
+.step h3{margin:6px 0 0;font-size:18px}
+.step p{margin:0;color:var(--mut);font-size:15px}
+.step .btn{margin-top:auto;align-self:flex-start}
+.step p+.btn{margin-top:10px}
+.cards{display:grid;gap:16px;grid-template-columns:repeat(3,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:14px;box-shadow:0 1px 2px #0b3d2d0a,0 8px 24px -12px #0b3d2d22}
+.card img{width:72px;height:72px;border-radius:18px;box-shadow:0 0 0 1px #0000000f,0 6px 14px -6px #0b3d2d55}
+.card h3{margin:0;font-size:20px}
+.card p{margin:0;color:var(--mut);font-size:15px;flex:1}
+.card .btn{width:100%}
+.pill{display:inline-block;font-size:12px;font-weight:600;color:var(--mut);background:#eef3f0;padding:3px 9px;border-radius:999px;vertical-align:middle;margin-left:6px}
+.share{background:var(--em);color:#fff;border-radius:var(--r);padding:28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.share h2{color:#fff;margin:0 0 6px;font-size:22px}
+.share p{margin:0;color:#d4ece1;max-width:460px}
+.share .btn{background:#fff;color:var(--em);border-color:#fff}
+.share .btn:hover{background:var(--em-soft)}
+.share :focus-visible{outline-color:#fff}
+.note{margin-top:20px;color:var(--mut);font-size:14px;text-align:center}
+.faq{display:grid;gap:10px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:0 18px}
+summary{cursor:pointer;font-weight:600;padding:16px 0;min-height:48px;list-style-position:inside}
+details p{margin:0 0 16px;color:var(--mut);font-size:15px}
+footer{margin-top:48px;text-align:center;color:var(--mut);font-size:13px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:760px){
+  .wrap{padding:32px 16px 40px}
+  .steps,.cards{grid-template-columns:minmax(0,1fr)}
+  .card{flex-direction:row;flex-wrap:wrap;align-items:center}
+  .card .t{flex:1;min-width:150px}
+  .card p{flex-basis:100%}
+  .card img{width:64px;height:64px;border-radius:16px}
+  .share .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<main>
-<h1>Android-тестирование</h1>
-<p class="s">Три приложения. Ссылки ведут в Google Play — обновления приходят автоматически.</p>
-<p><a class="btn" href="https://groups.google.com/g/quran-test">Вступить в группу тестирования</a></p>
+<div class="wrap">
+<header>
+  <span class="eyebrow">Закрытое тестирование · Android</span>
+  <h1>Помогите сделать приложения лучше</h1>
+  <p class="lead">Три приложения для Android: Dir Quran, Azkaral и MySaudiya. Установка идёт через Google Play, обновления приходят автоматически.</p>
+</header>
 
-<div class="c"><img src="icons/quran.png" alt=""><div class="i"><b>Quran</b><span>Android</span></div>
-<a class="btn" href="https://play.google.com/store/apps/details?id=org.quran.localreader">Открыть в Google Play</a></div>
+<section aria-labelledby="how">
+  <h2 id="how">Как присоединиться</h2>
+  <ol class="steps">
+    <li class="step"><span class="n" aria-hidden="true">1</span><h3>Вступите в группу</h3>
+      <p>Нажмите кнопку и вступите в Google-группу <strong>quran-test@googlegroups.com</strong> с тем аккаунтом, который используете в Google Play.</p>
+      <a class="btn" href="https://groups.google.com/g/quran-test" target="_blank" rel="noopener">Вступить в группу</a></li>
+    <li class="step"><span class="n" aria-hidden="true">2</span><h3>Установите через Google Play</h3>
+      <p>После вступления откройте любое приложение ниже и нажмите «Установить» на странице Google Play.</p>
+      <a class="btn ghost" href="#apps">К приложениям</a></li>
+    <li class="step"><span class="n" aria-hidden="true">3</span><h3>Участвуйте в тестировании</h3>
+      <p>Пользуйтесь приложениями как обычно. Если что-то работает не так, сообщите об этом — это и есть тестирование.</p></li>
+  </ol>
+</section>
 
-<div class="c"><img src="icons/azkaral.png" alt=""><div class="i"><b>Azkaral</b><span>Android</span></div>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.mysaudiya.azkar">Открыть в Google Play</a></div>
+<section id="apps" aria-labelledby="apps-h">
+  <h2 id="apps-h">Приложения</h2>
+  <div class="cards">
+    <article class="card">
+      <img src="icons/quran.png" width="72" height="72" alt="Иконка Dir Quran">
+      <div class="t"><h3>Dir Quran</h3></div>
+      <p>Приложение для чтения Корана.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=org.quran.localreader" target="_blank" rel="noopener">Открыть в Google Play<span class="sr"> — Dir Quran</span></a>
+    </article>
+    <article class="card">
+      <img src="icons/azkaral.png" width="72" height="72" alt="Иконка Azkaral">
+      <div class="t"><h3>Azkaral</h3></div>
+      <p>Азкары — поминания и дуа на каждый день.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mysaudiya.azkar" target="_blank" rel="noopener">Открыть в Google Play<span class="sr"> — Azkaral</span></a>
+    </article>
+    <article class="card">
+      <img src="icons/mysaudiya.png" width="72" height="72" alt="Иконка MySaudiya">
+      <div class="t"><h3>MySaudiya</h3></div>
+      <p>Сообщество в Саудовской Аравии: объявления, поездки, посылки и туры Умры.</p>
+      <a class="btn" href="https://play.google.com/store/apps/details?id=com.mysaudiya.app" target="_blank" rel="noopener">Открыть в Google Play<span class="sr"> — MySaudiya</span></a>
+    </article>
+  </div>
+  <p class="note">Если Google Play не показывает «Установить», подождите немного после вступления в группу и обновите страницу.</p>
+</section>
 
-<div class="c"><img src="icons/mysaudiya.png" alt=""><div class="i"><b>MySaudiya</b><span>Android</span></div>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.mysaudiya.app">Открыть в Google Play</a></div>
+<section class="share" aria-labelledby="share-h">
+  <div><h2 id="share-h">Пригласите друзей</h2><p>Скопируйте ссылку на эту страницу и отправьте тем, кто хочет присоединиться к тестированию.</p></div>
+  <button class="btn" id="copy" type="button">Скопировать ссылку</button>
+  <span id="status" class="sr" role="status" aria-live="polite"></span>
+</section>
 
-<ol><li>Вступите в группу тестирования (quran-test@googlegroups.com).</li><li>Откройте ссылку приложения и установите из Google Play.</li></ol>
-</main>
+<section aria-labelledby="faq-h">
+  <h2 id="faq-h">Вопросы</h2>
+  <div class="faq">
+    <details><summary>Какой аккаунт использовать?</summary><p>Тот же Google-аккаунт, которым вы пользуетесь в Google Play на своём телефоне.</p></details>
+    <details><summary>Нужен ли iPhone или компьютер?</summary><p>Нет. Тестирование проходит на Android-устройствах через Google Play.</p></details>
+    <details><summary>Как выйти из тестирования?</summary><p>Выйдите из Google-группы или удалите приложение.</p></details>
+  </div>
+</section>
+<footer>MySaudiya</footer>
+</div>
+<script>
+(function(){
+  var b=document.getElementById('copy'),s=document.getElementById('status');
+  var url=location.href.split('#')[0],label=b.textContent;
+  function done(m){s.textContent=m;b.textContent=m;setTimeout(function(){b.textContent=label;s.textContent=''},2200)}
+  function fallback(){
+    var t=document.createElement('textarea');t.value=url;t.setAttribute('readonly','');t.style.position='fixed';t.style.opacity='0';
+    document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}
+    document.body.removeChild(t);done(ok?'Ссылка скопирована':'Не удалось скопировать')
+  }
+  b.addEventListener('click',function(){
+    if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){done('Ссылка скопирована')},fallback)}
+    else fallback();
+  });
+})();
+</script>
 </body>
 </html>
